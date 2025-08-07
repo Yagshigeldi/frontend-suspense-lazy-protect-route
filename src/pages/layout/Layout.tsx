@@ -1,0 +1,17 @@
+import React from "react";
+import { Link, Outlet } from "react-router-dom";
+
+const Layout = () => {
+  return (
+    <div>
+      <Link to={"/"}>Home</Link>
+      <Link to={"/about"}>About</Link>
+      <Link to={"/login"}>Login</Link>
+      <main>
+        <Outlet/>
+      </main>
+    </div>
+  );
+};
+
+export default React.memo(Layout);
